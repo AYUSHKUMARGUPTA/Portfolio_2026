@@ -29,8 +29,8 @@ export default function Footer() {
               </span>
             </h2>
             <p className="text-slate-500 text-sm max-w-md mb-8 leading-relaxed">
-              Open to senior engineering roles focused on AI systems, full-stack architecture,
-              or healthcare technology. Let&apos;s connect.
+              Open to engineering roles focused on distributed systems, backend architecture,
+              and data engineering. Let&apos;s connect.
             </p>
             <a
               href="mailto:ayushkg97@gmail.com"

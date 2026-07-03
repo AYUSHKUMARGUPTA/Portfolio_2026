@@ -2,55 +2,55 @@
 
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { Trophy, Zap, BookOpen } from 'lucide-react'
+import { Zap, Network, Database } from 'lucide-react'
 
 const education = [
   {
-    degree: 'Master of Science in Computer Science',
-    school: 'City University of Seattle, WA',
-    period: 'Sep 2024 – Jun 2026',
-    gpa: '4.0 / 4.0',
-    capstone: 'Agentic AI Systems in Digital Health',
-    courses: ['Cloud Computing (AWS)', 'AI for Data Science', 'Machine Learning', 'System Design', 'Full-Stack Dev'],
+    degree: 'Master of Computer Science',
+    school: 'City University of Seattle, Washington, USA',
+    period: 'Jun 2026',
     featured: true,
   },
   {
-    degree: 'B.Tech in Information Science & Engineering',
-    school: 'Bangalore Institute of Technology, India',
-    period: 'Aug 2014 – May 2018',
-    gpa: '6.2 / 10.0',
-    capstone: null,
-    courses: ['Software Engineering', 'Data Structures & Algorithms', 'Operating Systems', 'Computer Networks'],
+    degree: 'Post-Graduation Diploma in Data Science',
+    school: 'International Institute of Information Technology, Bangalore, India',
+    period: 'Apr 2023',
+    featured: false,
+  },
+  {
+    degree: 'Bachelor of Technology in Information Science & Engineering',
+    school: 'Bangalore Institute of Technology, Bangalore, India',
+    period: 'May 2018',
     featured: false,
   },
 ]
 
-const community = [
+const highlights = [
   {
-    Icon: Trophy,
-    title: 'Insforge × Qoder AI Agent Hackathon',
-    sub: 'Competitive AI agent development challenge',
+    Icon: Zap,
+    title: '12M+ Monthly API Requests',
+    sub: 'FastAPI + GraphQL services engineered at ServiceNow',
+    cls: 'text-cyan-400 bg-cyan-400/10 border-cyan-400/20',
+  },
+  {
+    Icon: Network,
+    title: '1.5M+ Daily Events Processed',
+    sub: 'Kafka-driven logistics microservices at Infinite Infolab',
     cls: 'text-amber-400 bg-amber-400/10 border-amber-400/20',
   },
   {
-    Icon: Zap,
-    title: 'Agentic AI Intensive Program',
-    sub: 'Deep-dive into multi-agent systems & LLM orchestration',
+    Icon: Database,
+    title: '10M+ Daily Records Ingested',
+    sub: 'Serverless AWS Lambda + S3 pipelines at Space Infolab',
     cls: 'text-violet-400 bg-violet-400/10 border-violet-400/20',
-  },
-  {
-    Icon: BookOpen,
-    title: 'Student Assistant — AWS Cloud & MERN',
-    sub: 'Teaching graduate-level AI & cloud labs · City University of Seattle',
-    cls: 'text-cyan-400 bg-cyan-400/10 border-cyan-400/20',
   },
 ]
 
 const metrics = [
-  { value: '5', label: 'Companies' },
-  { value: '4.0', label: 'MS GPA' },
-  { value: '2×', label: 'MS Certified' },
-  { value: '130+', label: 'Clients Served' },
+  { value: '6+', label: 'Years Experience' },
+  { value: '3', label: 'Companies' },
+  { value: '3', label: 'Certifications' },
+  { value: '60%', label: 'Peak Latency Cut' },
 ]
 
 export default function Academic() {
@@ -67,7 +67,7 @@ export default function Academic() {
           className="mb-12"
         >
           <p className="text-[11px] font-medium tracking-[0.15em] uppercase text-cyan-400 mb-3">Background</p>
-          <h2 className="text-3xl font-bold tracking-tight text-white">Academic &amp; Community Footprint</h2>
+          <h2 className="text-3xl font-bold tracking-tight text-white">Academic &amp; Career Footprint</h2>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
@@ -87,7 +87,7 @@ export default function Academic() {
                       : 'border-white/[0.07] bg-white/[0.02]'
                   }`}
                 >
-                  <div className="flex items-start justify-between gap-4 mb-3">
+                  <div className="flex items-start justify-between gap-4">
                     <div>
                       <p className="font-semibold text-white text-sm leading-snug">{edu.degree}</p>
                       <p className="text-slate-500 text-xs mt-1">{edu.school}</p>
@@ -95,23 +95,6 @@ export default function Academic() {
                     <span className="text-[10px] text-slate-600 font-mono whitespace-nowrap flex-shrink-0">
                       {edu.period}
                     </span>
-                  </div>
-                  <div className="flex flex-wrap items-center gap-2 mb-4">
-                    <span className="text-[10px] px-2 py-1 rounded bg-emerald-400/10 border border-emerald-400/20 text-emerald-400 font-medium">
-                      GPA {edu.gpa}
-                    </span>
-                    {edu.capstone && (
-                      <span className="text-[10px] text-slate-600 font-mono">
-                        Capstone: {edu.capstone}
-                      </span>
-                    )}
-                  </div>
-                  <div className="flex flex-wrap gap-1.5">
-                    {edu.courses.map((c) => (
-                      <span key={c} className="text-[10px] px-2 py-0.5 rounded bg-white/[0.04] text-slate-600">
-                        {c}
-                      </span>
-                    ))}
                   </div>
                 </motion.div>
               ))}
@@ -121,10 +104,10 @@ export default function Academic() {
           {/* Community + Metrics */}
           <div>
             <p className="text-[10px] text-slate-600 uppercase tracking-widest font-medium mb-5">
-              Community &amp; Training
+              Scale &amp; Impact
             </p>
             <div className="space-y-3">
-              {community.map((item, i) => (
+              {highlights.map((item, i) => (
                 <motion.div
                   key={item.title}
                   initial={{ opacity: 0, x: 20 }}

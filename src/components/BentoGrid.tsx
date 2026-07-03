@@ -10,23 +10,20 @@ const techCategories = [
     labelCls: 'text-blue-400',
     items: [
       { name: 'Python', cls: 'bg-blue-500/10 border-blue-500/20 text-blue-300' },
-      { name: 'TypeScript', cls: 'bg-blue-500/10 border-blue-500/20 text-blue-300' },
+      { name: 'SQL', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
       { name: 'JavaScript', cls: 'bg-yellow-500/10 border-yellow-500/20 text-yellow-300' },
-      { name: 'Java', cls: 'bg-orange-500/10 border-orange-500/20 text-orange-300' },
-      { name: 'SQL / NoSQL', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
-      { name: 'GraphQL', cls: 'bg-pink-500/10 border-pink-500/20 text-pink-300' },
+      { name: 'TypeScript', cls: 'bg-blue-500/10 border-blue-500/20 text-blue-300' },
     ],
   },
   {
-    label: 'Backend',
+    label: 'Backend & API',
     labelCls: 'text-emerald-400',
     items: [
       { name: 'FastAPI', cls: 'bg-emerald-500/10 border-emerald-500/20 text-emerald-300' },
-      { name: 'Node.js', cls: 'bg-emerald-500/10 border-emerald-500/20 text-emerald-300' },
-      { name: 'ExpressJS', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
-      { name: 'Apollo', cls: 'bg-pink-500/10 border-pink-500/20 text-pink-300' },
-      { name: 'REST APIs', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
-      { name: 'PostgreSQL', cls: 'bg-violet-500/10 border-violet-500/20 text-violet-300' },
+      { name: 'Django REST Framework', cls: 'bg-emerald-500/10 border-emerald-500/20 text-emerald-300' },
+      { name: 'GraphQL', cls: 'bg-pink-500/10 border-pink-500/20 text-pink-300' },
+      { name: 'RESTful APIs', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
+      { name: 'Microservices Architecture', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
     ],
   },
   {
@@ -34,43 +31,61 @@ const techCategories = [
     labelCls: 'text-cyan-400',
     items: [
       { name: 'React', cls: 'bg-cyan-500/10 border-cyan-500/20 text-cyan-300' },
-      { name: 'Next.js', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
       { name: 'Angular', cls: 'bg-red-500/10 border-red-500/20 text-red-300' },
-      { name: 'D3.js', cls: 'bg-orange-500/10 border-orange-500/20 text-orange-300' },
       { name: 'Material UI', cls: 'bg-blue-500/10 border-blue-500/20 text-blue-300' },
-      { name: 'Kendo UI', cls: 'bg-violet-500/10 border-violet-500/20 text-violet-300' },
+      { name: 'HTML5 / CSS3', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
     ],
   },
   {
-    label: 'Cloud & Observability',
-    labelCls: 'text-amber-400',
-    items: [
-      { name: 'AWS', cls: 'bg-amber-500/10 border-amber-500/20 text-amber-300' },
-      { name: 'Microsoft Azure', cls: 'bg-blue-500/10 border-blue-500/20 text-blue-300' },
-      { name: 'Prometheus', cls: 'bg-orange-500/10 border-orange-500/20 text-orange-300' },
-      { name: 'Grafana', cls: 'bg-orange-500/10 border-orange-500/20 text-orange-300' },
-      { name: 'Kibana', cls: 'bg-pink-500/10 border-pink-500/20 text-pink-300' },
-    ],
-  },
-  {
-    label: 'AI & Data Science',
+    label: 'Data Engineering & ML',
     labelCls: 'text-violet-400',
     items: [
-      { name: 'LLM Orchestration', cls: 'bg-violet-500/10 border-violet-500/20 text-violet-300' },
-      { name: 'Ollama', cls: 'bg-violet-500/10 border-violet-500/20 text-violet-300' },
-      { name: 'Gemma', cls: 'bg-violet-500/10 border-violet-500/20 text-violet-300' },
-      { name: 'NumPy', cls: 'bg-blue-500/10 border-blue-500/20 text-blue-300' },
+      { name: 'ETL Development', cls: 'bg-violet-500/10 border-violet-500/20 text-violet-300' },
       { name: 'Pandas', cls: 'bg-blue-500/10 border-blue-500/20 text-blue-300' },
+      { name: 'NumPy', cls: 'bg-blue-500/10 border-blue-500/20 text-blue-300' },
+      { name: 'Scikit-learn', cls: 'bg-violet-500/10 border-violet-500/20 text-violet-300' },
+      { name: 'XGBoost', cls: 'bg-violet-500/10 border-violet-500/20 text-violet-300' },
+      { name: 'Predictive Analytics', cls: 'bg-violet-500/10 border-violet-500/20 text-violet-300' },
     ],
   },
   {
-    label: 'Healthcare & Architecture',
-    labelCls: 'text-emerald-400',
+    label: 'Distributed Systems & Messaging',
+    labelCls: 'text-amber-400',
     items: [
-      { name: 'FHIR R4', cls: 'bg-emerald-500/10 border-emerald-500/20 text-emerald-300' },
-      { name: 'Synthea', cls: 'bg-emerald-500/10 border-emerald-500/20 text-emerald-300' },
-      { name: 'Vertical Slice Arch', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
-      { name: 'Agile / Scrum', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
+      { name: 'Apache Kafka', cls: 'bg-amber-500/10 border-amber-500/20 text-amber-300' },
+      { name: 'Celery', cls: 'bg-amber-500/10 border-amber-500/20 text-amber-300' },
+      { name: 'Redis', cls: 'bg-red-500/10 border-red-500/20 text-red-300' },
+      { name: 'Task Orchestration', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
+    ],
+  },
+  {
+    label: 'Databases & ORM',
+    labelCls: 'text-pink-400',
+    items: [
+      { name: 'PostgreSQL', cls: 'bg-violet-500/10 border-violet-500/20 text-violet-300' },
+      { name: 'SQLAlchemy', cls: 'bg-pink-500/10 border-pink-500/20 text-pink-300' },
+      { name: 'Django ORM', cls: 'bg-pink-500/10 border-pink-500/20 text-pink-300' },
+      { name: 'Query Optimization', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
+    ],
+  },
+  {
+    label: 'Cloud & DevOps',
+    labelCls: 'text-orange-400',
+    items: [
+      { name: 'AWS Lambda / S3', cls: 'bg-orange-500/10 border-orange-500/20 text-orange-300' },
+      { name: 'Docker', cls: 'bg-blue-500/10 border-blue-500/20 text-blue-300' },
+      { name: 'Kubernetes', cls: 'bg-blue-500/10 border-blue-500/20 text-blue-300' },
+      { name: 'Jenkins CI/CD', cls: 'bg-red-500/10 border-red-500/20 text-red-300' },
+    ],
+  },
+  {
+    label: 'Monitoring & Testing',
+    labelCls: 'text-slate-400',
+    items: [
+      { name: 'ELK Stack', cls: 'bg-slate-500/10 border-slate-500/20 text-slate-300' },
+      { name: 'AWS CloudWatch', cls: 'bg-orange-500/10 border-orange-500/20 text-orange-300' },
+      { name: 'PyTest', cls: 'bg-emerald-500/10 border-emerald-500/20 text-emerald-300' },
+      { name: 'TDD', cls: 'bg-emerald-500/10 border-emerald-500/20 text-emerald-300' },
     ],
   },
 ]
@@ -135,9 +150,9 @@ export default function BentoGrid() {
             <p className="text-lg font-semibold text-white mt-0.5">Software Engineering</p>
             <div className="mt-5 space-y-2.5">
               {[
-                { company: 'Ernst & Young GDS LLP', period: '2018 – 2021' },
-                { company: 'SymphonyAI', period: '2021 – 2023' },
-                { company: 'Epicor Software', period: '2024' },
+                { company: 'ServiceNow', period: 'Mar 2026 – Current' },
+                { company: 'Infinite Infolab', period: 'Jan 2022 – Sep 2024' },
+                { company: 'Space Infolab', period: 'Oct 2018 – Dec 2021' },
               ].map(({ company, period }) => (
                 <div key={company} className="flex items-center justify-between text-xs">
                   <div className="flex items-center gap-2 text-slate-400">
@@ -160,14 +175,14 @@ export default function BentoGrid() {
             </div>
             <p className="text-[10px] text-slate-600 font-mono uppercase tracking-wider mb-4">Specialization</p>
             <p className="text-lg font-bold text-white leading-tight">
-              Agentic AI &amp; Healthcare Tech
+              Distributed Systems &amp; Data Engineering
             </p>
             <p className="text-sm text-slate-500 mt-3 leading-relaxed">
-              Multi-agent workflows, FHIR data layers &amp; Synthea-driven development.
+              Event-driven microservices, high-throughput APIs &amp; predictive analytics pipelines.
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
-              <span className="text-[10px] px-2 py-1 rounded-md bg-emerald-400/10 border border-emerald-400/20 text-emerald-400">FHIR R4</span>
-              <span className="text-[10px] px-2 py-1 rounded-md bg-emerald-400/10 border border-emerald-400/20 text-emerald-400">LLM Agents</span>
+              <span className="text-[10px] px-2 py-1 rounded-md bg-emerald-400/10 border border-emerald-400/20 text-emerald-400">Apache Kafka</span>
+              <span className="text-[10px] px-2 py-1 rounded-md bg-emerald-400/10 border border-emerald-400/20 text-emerald-400">Predictive Analytics</span>
             </div>
           </BentoCard>
 
@@ -188,6 +203,10 @@ export default function BentoGrid() {
               <div className="p-3 rounded-xl bg-white/[0.03] border border-white/[0.06]">
                 <p className="text-[10px] text-violet-400 font-medium mb-0.5">Microsoft · AI-900</p>
                 <p className="text-sm font-semibold text-white">Azure AI Fundamentals</p>
+              </div>
+              <div className="p-3 rounded-xl bg-white/[0.03] border border-white/[0.06]">
+                <p className="text-[10px] text-violet-400 font-medium mb-0.5">AWS</p>
+                <p className="text-sm font-semibold text-white">Certified AI Practitioner</p>
               </div>
             </div>
           </BentoCard>

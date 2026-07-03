@@ -38,23 +38,24 @@ export default function Hero() {
             >
               Building{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-cyan-300 to-emerald-400">
-                Production‑Grade
+                High‑Throughput
               </span>
               <br />
-              Intelligent Systems{' '}
+              Distributed Systems{' '}
               <span className="text-slate-600">&amp;</span>
               <br />
-              Full‑Stack Architectures.
+              Data Pipelines.
             </motion.h1>
 
             <motion.p
               {...fadeUp(0.2)}
               className="text-slate-400 text-lg leading-relaxed max-w-[520px]"
             >
-              Senior Software Engineer with{' '}
+              Software Engineer with{' '}
               <span className="text-slate-200 font-medium">6+ years</span> of experience
-              engineering high-throughput backend services, scalable React applications,
-              and cutting-edge Agentic AI solutions.
+              designing, scaling, and modernizing high-throughput distributed microservices
+              and data pipelines — cutting API latencies by up to 60% and migrating legacy
+              monoliths into event-driven architectures handling millions of daily requests.
             </motion.p>
 
             <motion.div {...fadeUp(0.27)} className="flex flex-wrap gap-3">
@@ -116,7 +117,7 @@ export default function Hero() {
                 />
                 <div className="absolute bottom-0 left-0 right-0 px-5 py-4 bg-gradient-to-t from-[#0B0F19] via-[#0B0F19]/60 to-transparent">
                   <p className="text-sm font-semibold text-white">Ayush Kumar Gupta</p>
-                  <p className="text-[11px] text-slate-400 mt-0.5">Seattle, WA · Senior Software Engineer</p>
+                  <p className="text-[11px] text-slate-400 mt-0.5">Seattle, WA · Software Engineer</p>
                 </div>
               </div>
             </div>

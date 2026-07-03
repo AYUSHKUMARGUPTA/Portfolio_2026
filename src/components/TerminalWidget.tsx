@@ -5,10 +5,10 @@ import { useEffect, useState } from 'react'
 
 const stack = [
   { name: 'Python · FastAPI', pct: 95, color: '#06B6D4' },
-  { name: 'React · TypeScript', pct: 92, color: '#06B6D4' },
-  { name: 'PostgreSQL · SQL', pct: 87, color: '#10B981' },
-  { name: 'LLM Orchestration', pct: 82, color: '#10B981' },
-  { name: 'AWS · Azure', pct: 78, color: '#A78BFA' },
+  { name: 'React · Angular', pct: 90, color: '#06B6D4' },
+  { name: 'PostgreSQL · SQLAlchemy', pct: 88, color: '#10B981' },
+  { name: 'Kafka · Celery · Redis', pct: 85, color: '#10B981' },
+  { name: 'AWS · Azure', pct: 80, color: '#A78BFA' },
 ]
 
 export default function TerminalWidget() {
